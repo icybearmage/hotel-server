@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hotel booking</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Hele siden */
+    .page {
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    /* Wrapper omkring titel + form */
+    .container {
+      width: 100%;
+      max-width: 500px;
+    }
+
+    /* Overskrift */
+    .title {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    /* Selve den hvide boks */
+    .booking-form {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    /* En gruppe (label + input/select) */
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    /* Knap */
+    .submit-button {
+      margin-top: 15px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 999px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .submit-button:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <div class="container">
+
+      <h1 class="title">Opret booking</h1>
+
+      <form id="bookingForm" class="booking-form">
+
+        <div class="form-group">
+          <input id="firstName" placeholder="Fornavn" required>
+        </div>
+
+        <div class="form-group">
+          <input id="lastName" placeholder="Efternavn" required>
+        </div>
+
+        <div class="form-group">
+          <input id="email" placeholder="Email" required>
+        </div>
+
+        <div class="form-group">
+          <input id="phone" placeholder="Telefon" required>
+        </div>
+
+        <div class="form-group">
+          <label for="roomSelect">Værelse</label>
+          <select id="roomSelect" required></select>
+        </div>
+
+        <div class="form-group">
+          <label for="checkIn">Check-in</label>
+          <input type="date" id="checkIn" required>
+        </div>
+
+        <div class="form-group">
+          <label for="checkOut">Check-out</label>
+          <input type="date" id="checkOut" required>
+        </div>
+
+        <div class="form-group">
+          <label for="totalPrice">Total pris</label>
+          <input id="totalPrice" type="number" value="0" readonly>
+        </div>
+
+        <button type="submit" class="submit-button">Opret booking</button>
+
+      </form>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
